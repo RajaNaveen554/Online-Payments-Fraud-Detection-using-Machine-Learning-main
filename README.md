@@ -46,7 +46,7 @@ ONLINE PAYMENTS FRAUD DETECTION USING ML \
 |Model Storage|	Pickle (model.pkl)|
 
 **Clone the repository:** 
-https://github.com/abhinavh-77/Online-Payments-Fraud-Detection-using-Machine-Learning
+https://github.com/RajaNaveen554/Online-Payments-Fraud-Detection-using-Machine-Learning-main.git
 
 ## ⚙️ How to Run the Project:
 
@@ -116,10 +116,10 @@ Model Training: training/Online_payment_Fraud_detection.ipynb
 
 ## 👨‍💻 Developed By
 
-Yadavalli Venkata Ravi Kumar
+Tirumalasetti Raja Naveen
 Machine Learning Project
 
-📧 Email: yadavallivenkataravikumarravi@gamil.com
+📧 Email: rajanaveentirumalasetti521@gmail.com
 
 ### 📜 License
 
